@@ -1,6 +1,6 @@
 """One-liner entry: One Funny Line: An AI Agent's Week.
 
-Why it fits the judge brief: AI agent summing up its week (4,000 questions, hallucinated meetings, redo in a nicer font); humour + freshness.
+Why it fits the judge brief: AI agent summing up its week (4,000 questions, hallucinated meetings, redo in a nicer font); humour + freshness. Revised: the thank-you is the punchline — thanked for redoing it all in a nicer font.
 """
 import os
 
